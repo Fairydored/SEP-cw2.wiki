@@ -1,0 +1,1 @@
+records of meeting minutes and attendance内容部分
