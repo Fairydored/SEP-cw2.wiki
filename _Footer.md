@@ -6,3 +6,10 @@
 ## Meeting content
 ### This meeting mainly determined the initial plan for main responsibilities of each team member, as follows: Rujin Lin is mainly responsible for the documentation and kanban related work, and also takes into account the software testing. Yijia Hu is mainly responsible for the back-end code writing and Ruonan Gong will complete the front-end design. Hangchen Guo takes the task of the front-end and back-end code writing and improvement. Junjie Xu is currently responsible for the investigation of major related websites and apps, looking for similar systems and Ziyang Zheng is responsible for the first meeting minutes, presentation, and software testing. 
 ### At the same time, the meeting clarified the system and software needed for software development in the future, and established the main learning objectives of the team members during the winter vacation.
+
+# Second Meeting
+## Date: 27/2/2024
+## Absence: None
+## Attendance: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
+## Conference organizer: Hangchen Guo 
+## Meeting content
