@@ -9,6 +9,15 @@
 ### At the same time, the meeting clarified the system and software needed for software development in the future, and established the main learning objectives of the team members during the winter vacation.
 
 # Second Meeting
+## Date: 29/12/2023
+## Absence: None
+## Attendance: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
+## Conference organizer: Hangchen Guo
+## Meeting Recorder: Ziyang Zheng 
+## Meeting content
+### Based on experiences of Mr.Zhao, our team was told to make adjustment in the task allocation. However, due to the pressure of approaching final tests of other modules, we might not have enough time to design a detail plan to make change. The meeting eventually decided that other three team members who were not involvde in writing code part would also try to participate in this. After this meeting, we had set a team repository in Github and Trello.
+
+# Third Meeting
 ## Date: 27/2/2024
 ## Absence: None
 ## Attendance: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
