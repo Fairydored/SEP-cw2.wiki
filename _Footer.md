@@ -13,3 +13,4 @@
 ## Attendance: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
 ## Conference organizer: Hangchen Guo 
 ## Meeting content
+### The meeting is aimed for review of using github. Hangchen Guo gave team members demonstrations to pull and push codes, with more details written in the bottom of the home page. On the other hand, with the deadline of CW1 approaching, we completed Belbin team role test and assigned the task of CW1. Ruonan Gong and Rujin Lin would finish the documentation for problems in CW1. Ziyang Zheng and Junjie Xu is responsible for writing wiki parts in the Github. And Hangchen Guo and Yijia Hu would complete the basic test of relevant softwares.
