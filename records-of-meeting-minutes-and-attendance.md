@@ -25,3 +25,12 @@
 ## Meeting Recorder: Ziyang Zheng 
 ## Meeting content
 ### The meeting is aimed for review of using github. Hangchen Guo gave team members demonstrations to pull and push codes, with more details written in the bottom of the home page. On the other hand, with the deadline of CW1 approaching, we completed Belbin team role test and assigned the task of CW1. Ruonan Gong and Rujin Lin would finish the documentation for problems in CW1. Ziyang Zheng and Junjie Xu is responsible for writing wiki parts in the Github. And Hangchen Guo and Yijia Hu would complete the basic test of relevant softwares.
+
+# Fourth Meeting
+## Date: 13/3/2024
+## Absence: None
+## Attendance: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
+## Conference organizer: Hangchen Guo
+## Meeting Recorder: Ziyang Zheng 
+## Meeting content
+### After the first class of Software Engineering Project, our group held the fourth meeting. During the meeting, we discussed user requirements of our project. Our teacher Mr.Zhao gave suggestion that our app can be based on fitness exercise application such as Keep, and two different roles can be considered, containing organizer(organize running, riding or pay to hold activities) and participant(participate in fitness exercise by app or using the app to record exercise data). Based on these suggestions, our group made a broad
