@@ -43,4 +43,13 @@
 ## Conference organizer: Hangchen Guo
 ## Meeting Recorder: Ziyang Zheng 
 ## Meeting content
-### The basic framework of our app has been formed, the purpose of this meeting is to conclude our completed work and the task needed to finish before the next sprint. We have finished the functionality for registration and log in, some pages for running, concluding data page for exercise and the page to show GPS. During applying the key of High moral map api (we only have the qualification to request the key for the web), we realized that it can not normally show up in mobile devices. Mr.Zhao gave suggestion that it is acceptable that if it can not normally work because of some objective reasons. We are trying to solve this issue rather than directly abandon it.
+### The basic framework of our app has been formed, the purpose of this meeting is to conclude our completed work and the task needed to finish before the next sprint. We have finished the functionality for registration and log in, some pages for running, concluding data page for exercise and the page to show GPS. During applying the key of High moral map api (we only have the qualification to request the key for the web), we realized that it can not normally show up in mobile devices. Mr.Zhao gave suggestion that it is acceptable that if it can not normally work because of some objective reasons. We are trying to solve this issue rather than directly abandon it before next sprint.
+
+# Sixth Meeting
+## Date: 7/4/2024
+## Absence: None
+## Attendance: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
+## Conference organizer: Hangchen Guo
+## Meeting Recorder: Ziyang Zheng 
+## Meeting content
+### To prepare for the presentation next day, we decided to hold this meeting. For the api issuse in the last meeting, we have solved it with embedding H5 code using webview. We discussed about materials that would be shown in the next day, and t
