@@ -52,4 +52,4 @@
 ## Conference organizer: Hangchen Guo
 ## Meeting Recorder: Ziyang Zheng 
 ## Meeting content
-### To prepare for the presentation next day, we decided to hold this meeting. For the api issuse in the last meeting, we have solved it with embedding H5 code using webview. We discussed about materials that would be shown in the next day, and t
+### To prepare for the presentation next day, we decided to hold this meeting. For the api issuse in the last meeting, we have solved it with embedding H5 code using webview. We discussed about materials that would be shown in the next day, and details that need to be changed in the previous power point. We have also concluded some drawbacks in the communications during this sprint: though we have been more active in this aspect, sometimes we may need to give more detailed respond to avoid misunderstanding. In conclusion, we made great progress in this sprint and we are looking forward to next one.
