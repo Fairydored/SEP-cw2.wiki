@@ -35,3 +35,12 @@
 ## Meeting content
 ### After the first class of Software Engineering Project, our group held the fourth meeting. During the meeting, we discussed user requirements of our project. Our teacher Mr.Zhao gave suggestion that our app can be based on fitness exercise application such as Keep, and two different roles can be considered, containing organizer(organize running, riding or pay to hold activities) and participant(participate in fitness exercise by app or using the app to record exercise data). Based on these suggestions, our group made a broad outline of user requirements. First, users can use app to record their exercise data for free. It may contain walking, running and riding. Once they register, they can not edit their ID. They can add friends with a limitation of number, and they can see their rank about the amount of exercise. However, for the business model of our application, we want to have VIP services for users who pay monthly or yearly. This kind of users may have one chance to edit their ID per month for free and their have unique VIP identification. Every month, they may receive a summary of their fitness exercise, which conclude some interesting data and professional data. And VIP users can also hold some fitness games supported by GPS with larger number for friends. After listening to our presentation, Mr.Zhao put forward that we can add some social services for VIP such as heterosexual dating, and this service would also be considered in our process of coding.
 ### Before the next presentation, the main purpose of our group is to complete the front-end and back-end for the part of registration.
+
+# Fifth Meeting
+## Date: 3/4/2024
+## Absence: None
+## Attendance: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
+## Conference organizer: Hangchen Guo
+## Meeting Recorder: Ziyang Zheng 
+## Meeting content
+### The basic framework of our app has been formed, the purpose of this meeting is to conclude our completed work and the task needed to finish before the next sprint. We have finished the functionality for registration and log in, some pages for running, concluding data page for exercise and the page to show GPS. During applying the key of High moral map api (we only have the qualification to request the key for the web), we realized that it can not normally show up in mobile devices. Mr.Zhao gave suggestion that it is acceptable that if it can not normally work because of some objective reasons. We are trying to solve this issue rather than directly abandon it.
