@@ -61,7 +61,7 @@
 ## Conference organizer: Hangchen Guo
 ## Meeting Recorder: Ziyang Zheng 
 ## Meeting content
-### 
+### The purpose of this meeting is to organize our work for third sprint and decide the arrangement. We decide to maintain the original distribution, which is 4 for frontend and 2 for backend. Our members alsoo discussed the possible issuses that may be encountered in the future and corresponding solution.
 
 # Eighth Meeting
 ## Date: 20/4/2024
