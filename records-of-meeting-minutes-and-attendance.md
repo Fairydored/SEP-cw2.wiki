@@ -53,3 +53,21 @@
 ## Meeting Recorder: Ziyang Zheng 
 ## Meeting content
 ### To prepare for the presentation next day, we decided to hold this meeting. For the api issuse in the last meeting, we have solved it with embedding H5 code using webview. We discussed about materials that would be shown in the next day, and details that need to be changed in the previous power point. We have also concluded some drawbacks in the communications during this sprint: though we have been more active in this aspect, sometimes we may need to give more detailed respond to avoid misunderstanding. In conclusion, we made great progress in this sprint and we are looking forward to next one.
+
+# Seventh Meeting
+## Date: 11/4/2024
+## Absence: None
+## Attendance: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
+## Conference organizer: Hangchen Guo
+## Meeting Recorder: Ziyang Zheng 
+## Meeting content
+### 
+
+# Eighth Meeting
+## Date: 20/4/2024
+## Absence: None
+## Attendance: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
+## Conference organizer: Hangchen Guo
+## Meeting Recorder: Ziyang Zheng 
+## Meeting content
+### To prepare for the presentation next day, we decided to hold this meeting. In this meeting, we have reviewed our work during this sprint. The conclusion is that we have basically completed all functionalities needed and soonly each member would provide its materials for the presentation. Due to the our process, our goal in the next sprint will be carefully checking our product and beautify our UI design.
