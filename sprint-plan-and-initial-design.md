@@ -13,7 +13,7 @@
 
 # sprint 2 plan and initial design
 ## Participant: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
-## Sprint Deadline : 5/5/2024
+## Sprint Deadline : 24/3/2024
 ## Goal
 ### 1. 
 ## Sprint backlog
