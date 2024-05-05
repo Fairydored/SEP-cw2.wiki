@@ -15,9 +15,10 @@
 ## Participant: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
 ## Sprint Deadline : 24/3/2024
 ## Goal
-### 1. 
+### 1. Link and deploy front and back ends
+### 2. Design of software background and application scenarios
 ## Sprint backlog
-### 1. 
+### 1. Familiar with programming languages and software
 
 # sprint 3 plan and initial design
 ## Participant: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
