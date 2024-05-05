@@ -13,6 +13,14 @@
 
 # sprint 2 plan and initial design
 ## Participant: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
+## Sprint Deadline : 5/5/2024
+## Goal
+### 1. 
+## Sprint backlog
+### 1. 
+
+# sprint 3 plan and initial design
+## Participant: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
 ## Sprint Deadline : 7/4/2024
 ## Goal
 ### 1. Add GPS functions
@@ -23,7 +31,7 @@
 ### 2. Improve the database
 ### 3. Connect frontend and backend
 
-# sprint 3 plan and initial design
+# sprint 4 plan and initial design
 ## Participant: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
 ## Sprint Deadline : 21/4/2024
 ## Goal
@@ -33,7 +41,7 @@
 ### 1. Beautify our UI
 ### 2. Add more logos or icons for declaration
 
-# sprint 4 plan and initial design
+# sprint 5 plan and initial design
 ## Participant: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
 ## Sprint Deadline : 5/5/2024
 ## Goal
