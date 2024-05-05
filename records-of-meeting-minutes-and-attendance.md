@@ -71,3 +71,21 @@
 ## Meeting Recorder: Ziyang Zheng 
 ## Meeting content
 ### To prepare for the presentation next day, we decided to hold this meeting. In this meeting, we have reviewed our work during this sprint. The conclusion is that we have basically completed all functionalities needed and soonly each member would provide its materials for the presentation. Due to the our process, our goal in the next sprint will be carefully checking our product and beautify our UI design.
+
+# Ninth Meeting
+## Date: 28/4/2024
+## Absence: None
+## Attendance: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
+## Conference organizer: Hangchen Guo
+## Meeting Recorder: Junjie Xu
+## Meeting content
+### The objective of this meeting is to conduct a comprehensive review of the accomplishments achieved during the fourth sprint. We evaluated the progress against our sprint goals, identified any outstanding deliverables, and delineated the tasks that require completion during the forthcoming May Day holiday period. This session aims to ensure that we are on track with our project timeline and to facilitate a seamless transition into the subsequent phase of our project.
+
+# Tenth Meeting
+## Date: 5/5/2024
+## Absence: None
+## Attendance: Hangchen Guo, Rujin Lin, Ruonan Gong, Junjie Xu, Yijia Hu, Ziyang Zheng
+## Conference organizer: Hangchen Guo
+## Meeting Recorder: Junjie Xu
+## Meeting content
+### To prepare for the presentation next day, we decided to hold this meeting. In this meeting, we have reviewed our work during this sprint. We have reached a consensus that the necessary features have been implemented with a high degree of proficiency, and the user interface has been significantly enhanced as it has been populated with content. Moving forward, we anticipate a phase of optimization for our software, continuing until the point of product acceptance.
